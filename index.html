@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e9e7e1">
+    <title>Social Democracy: An Alternate History</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="masthead">
+        <p class="eyebrow">A small interactive history</p>
+        <h1>Social Democracy:<br><span>An Alternate History</span></h1>
+        <p class="masthead-note">Germany, 1930–1933 · One story, one sitting</p>
+      </header>
+
+      <section class="game-card" aria-labelledby="chapter-title">
+        <div class="game-topline">
+          <p id="chapter-date" class="date-stamp">A story in five chapters</p>
+          <p id="chapter-count" class="chapter-count">Ready when you are</p>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <span id="progress-fill"></span>
+        </div>
+
+        <div class="play-area">
+          <div class="story-copy">
+            <p id="chapter-location" class="location"></p>
+            <h2 id="chapter-title">The committee is in session</h2>
+            <p id="chapter-text" class="chapter-text">
+              The rent is due, the winter is not letting up, and someone has
+              brought a whole tin of biscuits to a meeting that was supposed to
+              last ten minutes. The choices are yours.
+            </p>
+            <p id="outcome-text" class="outcome-text" aria-live="polite"></p>
+            <div id="choices" class="choices">
+              <button id="start-button" class="primary-button" type="button">
+                Begin the story
+              </button>
+            </div>
+          </div>
+
+          <aside class="ledger" aria-label="Committee ledger">
+            <h3>Committee ledger</h3>
+            <p class="ledger-note">The things you can carry forward.</p>
+            <div class="stat">
+              <div class="stat-label">
+                <span>Solidarity</span><span id="solidarity-value">—</span>
+              </div>
+              <div class="stat-track" aria-hidden="true">
+                <span id="solidarity-bar"></span>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat-label">
+                <span>Public trust</span><span id="trust-value">—</span>
+              </div>
+              <div class="stat-track" aria-hidden="true">
+                <span id="trust-bar"></span>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat-label">
+                <span>Morale</span><span id="morale-value">—</span>
+              </div>
+              <div class="stat-track" aria-hidden="true">
+                <span id="morale-bar"></span>
+              </div>
+            </div>
+            <p class="ledger-footnote">A warm cup of tea is not a strategy. It helps, though.</p>
+          </aside>
+        </div>
+        <footer class="card-footer">
+          <span>Fictional people · Alternate-history choices</span>
+          <span>No save file · Refresh to start over</span>
+        </footer>
+      </section>
+
+      <p class="disclaimer">
+        This is a work of historical fiction, not a simulation of every
+        political or personal experience of the period.
+      </p>
+    </main>
+  </body>
+</html>
